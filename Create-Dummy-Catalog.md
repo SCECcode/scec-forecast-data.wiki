@@ -1,6 +1,6 @@
 Here is how to get to a dummy catalog:
 
-https://forecast.derivacloud.org/chaise/recordset/#1/Core:Instance@sort(RCT::desc::,RID)
+https://forecast.derivacloud.org/chaise/recordset/#2/Core:Instance@sort(RCT::desc::,RID)
 
 This URL says use the chaise/recordset application on catalog #1 on schema Core and table Instance.  Sort based on creation time and record ID.
 
