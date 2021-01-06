@@ -1,4 +1,6 @@
 Welcome to the scec-forecast-data wiki!
 
 Topics:
-*[Create Dummy Catalog]
+[Git repo]
+[Slack Channel]
+[Create Dummy Catalog]
