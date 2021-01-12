@@ -1,4 +1,5 @@
 here is an example of a model which has a raw URI in it.  This is our standard definition for a shared term. In this case the URI is used to refer to a PID, which can be the identifier in an externally defined controlled vocabulary.
+<pre>
 column_defs = [
     em.Column.define(
         'id',
@@ -39,3 +40,4 @@ column_defs = [
     em.Column.define('Owner', em.builtin_types['text'], comment=column_comment['Owner'],
                      ),
 ]
+</pre>
