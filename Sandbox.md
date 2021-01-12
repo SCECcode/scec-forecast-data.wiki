@@ -1,0 +1,10 @@
+copied it over and didn’t modify any of the configuration files to reflect the new server.  So its possible stuff isn’t quite working yet.
+
+However, in general, the situation is a little more complicated than you might realize.  In general, derive is used to organize a collection of data assets, which are typically files.  The files themselves live in an object store (we have a thin object store layer called Hatrac that can live on top of a linux file system or S3.) Because an asset is an object, it is immutable, it has a version number, a checksum, etc.  Within the ER model, we identify specific object attributes to be an asset via an annotation (https://docs.derivacloud.org/ermrestjs/user-docs/annotation.html#tag-2017-asset). For any element that has this annotation, the create or edit view of a element of that object type will have an upload button generated that will allow you to select a file, and concurrently associate metadata data with it, as well as generating core metadata such as file length, MD5 checksum, etc.
+
+So if you go to: https://forecast.derivacloud.org/chaise/recordset/#1/Core:Instance@sort(RCT::desc::,RID) and select create, you will be given the option to upload a file, as well as specify associated metadata such as the application type, the name of the file, etc.
+
+Feel free to create these records… there is nothing you can do to break the system here.
+
+
+Sometimes, you may want to upload a lot of files, and using the UI is not convenient.  For these, we provide a bulk upload tool (both UI and CLI), which takes a spreadsheet with the metadata and a directory of files following some user define naming convention and uploads the files into the object store, creates a metadata record for the new asset, and links it into the URL for the newly created asset.
